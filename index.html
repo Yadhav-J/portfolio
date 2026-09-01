@@ -1,167 +1,718 @@
 <!DOCTYPE html>
-
 <html lang="en">
 
-    <head>
-        <title>PORTFOLIO</title>
-        <link rel="icon" href="img/LOGO.png">
-        <link rel="stylesheet" href="style.css">
-    </head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <body style="background-color: rgb(248, 241, 241); 
-            color: rgb(16, 16, 16);">
+    <title>Yadhav J | Software Developer Portfolio</title>
 
-        <center>
+    <link rel="icon" href="img/LOGO.png">
+    <link rel="stylesheet" href="style.css">
+</head>
 
-            <h1 id="one">Welcome to My Portfolio</h1>
+<body>
 
-            <img src="img/yadhav.jpeg"
-                 alt="Yadhav"
-                 width="200"
-                 height="200">
+    <!-- NAVBAR -->
+    <header class="navbar">
 
-            <h2>Yadhav J</h2>
+        <a href="#home" class="logo">
+            Y<span>J</span>
+        </a>
 
-            <p>
-                B.E. Electronics and Communication Engineering Student
-            </p>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
 
-        </center>
+        <button class="menu-button" id="menuButton">
+            ☰
+        </button>
 
-        <hr>
+    </header>
 
-        <h2>About Me</h2>
+
+    <!-- HERO -->
+    <main>
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    ECE STUDENT • SOFTWARE DEVELOPMENT
+                </p>
+
+                <h1>
+                    Building my path<br>
+                    into the <span>IT industry.</span>
+                </h1>
+
+                <p class="hero-description">
+                    I am Yadhav J, a B.E. Electronics and Communication
+                    Engineering student passionate about software development,
+                    web technologies and practical problem solving.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary">
+                        View My Projects
+                        <span>→</span>
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me
+                    </a>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div>
+                        <strong>01</strong>
+                        <span>Developer</span>
+                    </div>
+
+                    <div>
+                        <strong>02</strong>
+                        <span>Projects</span>
+                    </div>
+
+                    <div>
+                        <strong>∞</strong>
+                        <span>Learning</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-card">
+
+                <div class="card-top">
+                    <span class="status-dot"></span>
+                    <span>AVAILABLE FOR LEARNING</span>
+                </div>
+
+                <div class="code-window">
+
+                    <div class="window-header">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="code-content">
+
+                        <p>
+                            <span class="code-purple">const</span>
+                            developer =
+                        </p>
+
+                        <p class="indent">
+                            {
+                        </p>
+
+                        <p class="indent">
+                            name:
+                            <span class="code-green">
+                                "Yadhav J"
+                            </span>,
+                        </p>
+
+                        <p class="indent">
+                            degree:
+                            <span class="code-green">
+                                "ECE"
+                            </span>,
+                        </p>
+
+                        <p class="indent">
+                            focus:
+                            <span class="code-green">
+                                "IT Industry"
+                            </span>,
+                        </p>
+
+                        <p class="indent">
+                            learning:
+                            <span class="code-green">
+                                "Full Stack"
+                            </span>
+                        </p>
+
+                        <p>
+                            };
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="card-footer">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Git</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about" class="section">
+
+            <div class="section-heading">
+
+                <p class="section-number">
+                    01 / ABOUT
+                </p>
+
+                <h2>
+                    A student who learns<br>
+                    by <span>building.</span>
+                </h2>
+
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-text">
+
+                    <p>
+                        Hello, I am Yadhav. I am currently pursuing
+                        B.E. Electronics and Communication Engineering
+                        at Saveetha Engineering College.
+                    </p>
+
+                    <p>
+                        My current career focus is the IT industry.
+                        I am developing my programming, web development
+                        and problem-solving skills through practical
+                        projects.
+                    </p>
+
+                    <p>
+                        I believe the best way to learn technology is
+                        to build things, break them, understand why
+                        they broke, and build them better.
+                    </p>
+
+                </div>
+
+                <div class="about-info">
+
+                    <div class="info-box">
+                        <span>01</span>
+                        <div>
+                            <h3>Self Learning</h3>
+                            <p>
+                                Continuously learning new technologies
+                                and development concepts.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <span>02</span>
+                        <div>
+                            <h3>Problem Solving</h3>
+                            <p>
+                                Improving logical thinking through
+                                programming and projects.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-box">
+                        <span>03</span>
+                        <div>
+                            <h3>Project Based</h3>
+                            <p>
+                                Turning concepts into practical
+                                applications.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS -->
+        <section id="skills" class="section light-section">
+
+            <div class="section-heading">
+
+                <p class="section-number">
+                    02 / SKILLS
+                </p>
+
+                <h2>
+                    Technologies I<br>
+                    am <span>working with.</span>
+                </h2>
+
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">
+                        HTML
+                    </div>
+
+                    <h3>HTML</h3>
+
+                    <p>
+                        Building structured and semantic web pages.
+                    </p>
+
+                    <div class="skill-level">
+                        <div class="skill-bar">
+                            <div data-level="90"></div>
+                        </div>
+                        <span>90%</span>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">
+                        CSS
+                    </div>
+
+                    <h3>CSS</h3>
+
+                    <p>
+                        Creating responsive layouts and modern interfaces.
+                    </p>
+
+                    <div class="skill-level">
+                        <div class="skill-bar">
+                            <div data-level="80"></div>
+                        </div>
+                        <span>80%</span>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">
+                        JS
+                    </div>
+
+                    <h3>JavaScript</h3>
+
+                    <p>
+                        Adding logic and interactivity to web applications.
+                    </p>
+
+                    <div class="skill-level">
+                        <div class="skill-bar">
+                            <div data-level="65"></div>
+                        </div>
+                        <span>65%</span>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">
+                        PY
+                    </div>
+
+                    <h3>Python</h3>
+
+                    <p>
+                        Programming, automation and problem solving.
+                    </p>
+
+                    <div class="skill-level">
+                        <div class="skill-bar">
+                            <div data-level="70"></div>
+                        </div>
+                        <span>70%</span>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">
+                        C
+                    </div>
+
+                    <h3>C Programming</h3>
+
+                    <p>
+                        Understanding programming fundamentals and logic.
+                    </p>
+
+                    <div class="skill-level">
+                        <div class="skill-bar">
+                            <div data-level="65"></div>
+                        </div>
+                        <span>65%</span>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">
+                        GIT
+                    </div>
+
+                    <h3>Git & GitHub</h3>
+
+                    <p>
+                        Version control and collaborative development.
+                    </p>
+
+                    <div class="skill-level">
+                        <div class="skill-bar">
+                            <div data-level="70"></div>
+                        </div>
+                        <span>70%</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+
+            <div class="section-heading">
+
+                <p class="section-number">
+                    03 / PROJECTS
+                </p>
+
+                <h2>
+                    Things I have<br>
+                    <span>built.</span>
+                </h2>
+
+            </div>
+
+
+            <div class="projects-grid">
+
+                <article class="project-card featured">
+
+                    <div class="project-top">
+
+                        <span class="project-number">
+                            01
+                        </span>
+
+                        <span class="project-status">
+                            CURRENT
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Campus Command Center
+                    </h3>
+
+                    <p>
+                        A student management dashboard designed to
+                        manage tasks, study plans, assignments, projects
+                        and coding progress in one place.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>LocalStorage</span>
+                    </div>
+
+                    <a href="https://github.com/Yadhav-J/campus-command-center"
+                       target="_blank"
+                       class="project-link">
+                        View on GitHub →
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-top">
+
+                        <span class="project-number">
+                            02
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        Personal Portfolio
+                    </h3>
+
+                    <p>
+                        A responsive personal portfolio website created
+                        to showcase my education, technical skills,
+                        projects and career direction.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="#home" class="project-link">
+                        Current Project →
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-top">
+
+                        <span class="project-number">
+                            03
+                        </span>
+
+                    </div>
+
+                    <h3>
+                        HTML Calculator
+                    </h3>
+
+                    <p>
+                        A basic calculator created while learning
+                        web page structure, forms and JavaScript
+                        programming concepts.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <span class="project-link disabled">
+                        Learning Project
+                    </span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+        <section id="education" class="section light-section">
+
+            <div class="section-heading">
+
+                <p class="section-number">
+                    04 / EDUCATION
+                </p>
+
+                <h2>
+                    My academic<br>
+                    <span>journey.</span>
+                </h2>
+
+            </div>
+
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-date">
+                        CURRENT
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <h3>
+                            B.E. Electronics and Communication Engineering
+                        </h3>
+
+                        <p class="institution">
+                            Saveetha Engineering College
+                        </p>
+
+                        <p>
+                            Currently pursuing engineering with a growing
+                            focus on programming, software development
+                            and the IT industry.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CURRENTLY LEARNING -->
+        <section class="learning-section">
+
+            <div>
+
+                <p class="section-number">
+                    CURRENTLY LEARNING
+                </p>
+
+                <h2>
+                    Full Stack<br>
+                    <span>Development</span>
+                </h2>
+
+            </div>
+
+            <div class="learning-list">
+
+                <div>
+                    <span>01</span>
+                    <p>HTML & CSS</p>
+                </div>
+
+                <div>
+                    <span>02</span>
+                    <p>JavaScript</p>
+                </div>
+
+                <div>
+                    <span>03</span>
+                    <p>Git & GitHub</p>
+                </div>
+
+                <div>
+                    <span>04</span>
+                    <p>Problem Solving</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section id="contact" class="section contact-section">
+
+            <div class="section-heading">
+
+                <p class="section-number">
+                    05 / CONTACT
+                </p>
+
+                <h2>
+                    Let's connect<br>
+                    and <span>build.</span>
+                </h2>
+
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-message">
+
+                    <p>
+                        I am currently focused on developing my
+                        software development skills and building
+                        practical projects for the IT industry.
+                    </p>
+
+                    <a href="mailto:yadhavj01@gmail.com"
+                       class="email-link">
+                        yadhavj01@gmail.com
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+
+                <div class="contact-links">
+
+                    <a href="https://github.com/Yadhav-J"
+                       target="_blank">
+                        <span>GitHub</span>
+                        <span>↗</span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/yadhav-j-a061b1426/"
+                       target="_blank">
+                        <span>LinkedIn</span>
+                        <span>↗</span>
+                    </a>
+
+                    <a href="mailto:yadhavj01@gmail.com">
+                        <span>Email</span>
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            Y<span>J</span>
+        </div>
 
         <p>
-            Hello, I am Yadhav. I am currently pursuing B.E. Electronics
-            and Communication Engineering at Saveetha Engineering College.
-            I am interested in software development and currently focusing
-            on building my skills for the IT industry.
+            Designed & built by Yadhav J
         </p>
 
         <p>
-            I am currently learning Full Stack Development, programming,
-            Git, GitHub, HTML, CSS, JavaScript and Data Structures.
-            I enjoy learning by building practical projects.
+            © <span id="year"></span> Yadhav J
         </p>
 
-        <hr>
+    </footer>
 
-        <h2>Education</h2>
 
-        <table border="1" cellpadding="10">
+    <script src="script.js"></script>
 
-            <tr>
-                <th>Qualification</th>
-                <th>Institution</th>
-                <th>Status</th>
-            </tr>
-
-            <tr>
-                <td>B.E. Electronics and Communication Engineering</td>
-                <td>Saveetha Engineering College</td>
-                <td>Currently Pursuing</td>
-            </tr>
-
-        </table>
-
-        <hr>
-
-        <h2>Technical Skills</h2>
-
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Python</li>
-            <li>C Programming</li>
-            <li>Git</li>
-            <li>GitHub</li>
-            <li>SCILAB</li>
-        </ul>
-
-        <hr>
-
-        <h2>Currently Learning</h2>
-
-        <ol>
-            <li>Full Stack Development</li>
-            <li>JavaScript</li>
-            <li>Web Development</li>
-            <li>Problem Solving</li>
-        </ol>
-
-        <hr>
-
-        <h2>Projects</h2>
-
-        <h3>1. Personal Portfolio Website</h3>
-
-        <p>
-            A personal portfolio website developed using HTML to showcase
-            my education, skills, projects and learning journey.
-        </p>
-
-        <h3>2. HTML Calculator</h3>
-
-        <p>
-            A basic calculator project created while learning HTML and
-            understanding the structure of web pages and forms.
-        </p>
-
-        <hr>
-
-        <h2>Career Objective</h2>
-
-        <p>
-            To build a career in the IT industry by developing strong
-            programming, problem-solving and software development skills
-            and by working on practical real-world projects.
-        </p>
-
-        <hr>
-
-        <h2>Strengths</h2>
-
-        <ul>
-            <li>Self-learning</li>
-            <li>Problem-solving</li>
-            <li>Technical curiosity</li>
-            <li>Willingness to learn new technologies</li>
-            <li>Practical project-based learning</li>
-        </ul>
-
-        <hr>
-
-        <h2>Contact</h2>
-
-        <p>
-            <b>Name:</b> Yadhav J
-        </p>
-
-        <p>
-            <b>Course:</b> B.E. Electronics and Communication Engineering
-        </p>
-
-        <p>
-            <b>College:</b> Saveetha Engineering College
-        </p>
-
-        <p>
-            <b>Email:</b> <a href="mailto:yadhavj01@gmail.com">yadhavj01@gmail.com</a>
-        </p>
-
-        <p>
-            <b>GitHub:</b> <a href="https://github.com/Yadhav-J">github.com</a>
-        </p>
-
-        <p>
-            <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/yadhav-j-a061b1426/">linkedin.com</a>
-        </p>
-
-        <hr>
-
-    </body>
+</body>
 
 </html>
-```
