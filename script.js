@@ -103,36 +103,38 @@ window.addEventListener("scroll", updateActiveNavigation);
 
 const skillBars = document.querySelectorAll(".skill-bar div");
 
-const skillObserver = new IntersectionObserver(
-    function (entries, observer) {
+if ("IntersectionObserver" in window) {
 
-        entries.forEach(function (entry) {
+    const skillObserver = new IntersectionObserver(
+        function (entries, observer) {
 
-            if (entry.isIntersecting) {
+            entries.forEach(function (entry) {
 
-                const bar = entry.target;
+                if (entry.isIntersecting) {
 
-                const level = bar.getAttribute("data-level");
+                    const bar = entry.target;
 
-                bar.style.width = level + "%";
+                    const level = bar.getAttribute("data-level");
 
-                observer.unobserve(bar);
+                    bar.style.width = level + "%";
 
-            }
+                    observer.unobserve(bar);
 
-        });
+                }
 
-    },
-    {
-        threshold: 0.5
-    }
-);
+            });
 
+        },
+        {
+            threshold: 0.5
+        }
+    );
 
-skillBars.forEach(function (bar) {
-    skillObserver.observe(bar);
-});
+    skillBars.forEach(function (bar) {
+        skillObserver.observe(bar);
+    });
 
+}
 
 /* =========================================
    SCROLL REVEAL
@@ -142,38 +144,44 @@ const revealElements = document.querySelectorAll(
     ".skill-card, .project-card, .info-box, .timeline-item"
 );
 
-const revealObserver = new IntersectionObserver(
-    function (entries, observer) {
+if ("IntersectionObserver" in window) {
 
-        entries.forEach(function (entry) {
+    const revealObserver = new IntersectionObserver(
+        function (entries, observer) {
 
-            if (entry.isIntersecting) {
+            entries.forEach(function (entry) {
 
-                entry.target.style.opacity = "1";
-                entry.target.style.transform = "translateY(0)";
+                if (entry.isIntersecting) {
 
-                observer.unobserve(entry.target);
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform = "translateY(0)";
 
-            }
+                    observer.unobserve(entry.target);
 
-        });
+                }
 
-    },
-    {
-        threshold: 0.15
-    }
-);
+            });
 
+        },
+        {
+            threshold: 0.15
+        }
+    );
 
-revealElements.forEach(function (element) {
+    revealElements.forEach(function (element) {
+        element.style.opacity = "0";
+        element.style.transform = "translateY(25px)";
+        element.style.transition = "opacity 0.7s ease, transform 0.7s ease";
 
-    element.style.opacity = "0";
-    element.style.transform = "translateY(25px)";
-    element.style.transition = "opacity 0.7s ease, transform 0.7s ease";
+        revealObserver.observe(element);
+    });
 
-    revealObserver.observe(element);
-
-});
+} else {
+    revealElements.forEach(function (element) {
+        element.style.opacity = "1";
+        element.style.transform = "translateY(0)";
+    });
+}
 
 
 /* =========================================
